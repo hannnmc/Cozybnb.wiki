@@ -1,0 +1,6 @@
+Welcome to the Cozybnb wiki!
+
+# Cozybnb Design Documents
+
+- [MVP list](mvp-list)
+- [Schema](schema)
