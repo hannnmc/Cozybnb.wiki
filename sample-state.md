@@ -4,8 +4,8 @@
     listings: {
       1: {
         id: 1,
-        lat: 40.726
-        long: -73.991
+        lat: 40.726,
+        long: -73.991,
         ownerId: 1,
         listingType: "Entire Place",
         numRooms: 2,
@@ -20,8 +20,8 @@
       },
       2: {
         id: 2,
-        lat: 40.722
-        long: -73.55
+        lat: 40.722,
+        long: -73.55,
         ownerId: 2,
         listingType: "Entire Place",
         numRooms: 4,
