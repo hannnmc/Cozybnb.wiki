@@ -6,3 +6,4 @@ Welcome to the Cozybnb wiki!
 - [Schema](schema)
 - [Sample State](sample-state)
 - [Frontend Routes](frontend-routes)
+- [Backend Routes](backend-routes)
