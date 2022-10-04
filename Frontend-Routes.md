@@ -1,30 +1,20 @@
 
 - ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- ```/```
-    - ```Splash```
-- signup
-SessionForm
-- feed
-ChirpIndex
-ChirpIndexItem
-- users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-- chirps/new
-ChirpForm
-- chirps/:chirpId
-ChirpShow
-- chirps/:chirpId/edit
-ChirpForm
+   - ```home```
+- ```/login```
+   - ```LoginPage```
+- ```/signup```
+   - ```CreateUser```
+- ```/search```
+   - ```SearchPage```
+      - ```LocalListings```
+- ```/users/:userId```
+   - ```UserListings```
+   - ```userReservations```
+      - ```Reviews```
+- ```/listings/new```
+    - ```createListing```
+- ```/listings/:listingId```
+    - ```showListing```
+- ```/listings/:listingId/edit ```
+    - ```editListing```
