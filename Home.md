@@ -5,3 +5,4 @@ Welcome to the Cozybnb wiki!
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
+- [Frontend Routes](frontend-routes)
