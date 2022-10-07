@@ -17,7 +17,7 @@
    - ```DELETE /api/listings/:id``` - remove a listing
 
 ```reviews```
-   - ```Get /api/reviews``` - return reviews for a listing
+   - ```GET /api/reviews``` - return reviews for a listing
    - ```POST /api/reviews``` - create review
    - ```PATCH /api/reviews/:id``` - update review
    - ```DELETE /api/reviews/:id``` - delete review
