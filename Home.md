@@ -7,3 +7,5 @@ Welcome to the Cozybnb wiki!
 - [Sample State](sample-state)
 - [Frontend Routes](frontend-routes)
 - [Backend Routes](backend-routes)
+
+- [/](live-link)
