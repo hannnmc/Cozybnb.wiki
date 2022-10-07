@@ -8,4 +8,4 @@ Welcome to the Cozybnb wiki!
 - [Frontend Routes](frontend-routes)
 - [Backend Routes](backend-routes)
 
-- <Link-link coming soon>
+- Live-link coming soon
